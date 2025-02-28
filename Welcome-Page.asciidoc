@@ -1,0 +1,5 @@
+# **Journey of the Prairie King**
+
+Journey of the Prairie King is a minigame featured in Stardew Valley. Players take on the role of a gunslinger fighting waves of enemies across different levels, using power-ups and upgrades to survive. With retro pixel-art graphics and a Wild West theme, it offers an arcade-style experience within the main game.
+
+![Portada JOTPK](https://github.com/user-attachments/assets/d084c7c8-ef6e-49b7-8294-b2692ead081a)
