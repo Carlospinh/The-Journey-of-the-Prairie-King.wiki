@@ -3,4 +3,4 @@
 
 This is the game we have to create, both design and program. Project I is based on the process of creating the video game, from 0 to the final game. During this work we test all the skills and knowledge acquired so far throughout the course. The screens, the characters, the scenes, the different maps, the interface... everything is included in the work.
 
-Translated with DeepL.com (free version)
+
