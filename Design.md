@@ -1,1 +1,1 @@
-a
+The square, regular-shaped base reminds us of the same shape as a ring, and (knowing that the game works in rounds) we can see that the space has a competitive connotation, that is to say, the space is a battlefield.
