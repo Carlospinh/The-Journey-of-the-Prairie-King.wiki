@@ -1,5 +1,6 @@
 ### **NARRATIVE STRUCTURE**
-The square, regular-shaped base reminds us of the same shape as a ring, and (knowing that the game works in rounds) we can see that the space has a competitive connotation, so it means, the space is a battlefield. 
+The square, regular-shaped base reminds us of the same shape as a ring, and (knowing that the game works in rounds) we can see that the space has a competitive connotation, so it means, the space is a battlefield. As the game progresses and the player moves through the rounds, the theme of the map changes according to the number of rounds reached. It starts in the desert, then our character travels to a forest, and finally to a snowy cemetery. It is obvious that the enemies change as the atmosphere changes. 
+The story behind the game is based on a western cowboy trying to escape and advance from the various obstacles he encounters during his journey. The cowboy, ‘the prairie king’, faces three bosses throughout the game, two of them cowboys and the last one is a witch called Fecter.
 
 ***
 
