@@ -32,7 +32,7 @@ When you beat the game without dying once you get the achievement ‘Fector's Ch
 ***
 ### **CONTROLS**
 
-![Controls](https://github.com/user-attachments/assets/cc79b797-22fd-4ac6-a780-eea2e9939a7f)
+![image](https://github.com/user-attachments/assets/add001d2-ad86-44d1-80f2-f56d77c3ca38)
 
 * **Move:** W _(UP)_, A _(Left)_, S _(Down)_, D _(Right)_
 * **Shoot:** Arrow keys (↑, ↓, ←, →)
