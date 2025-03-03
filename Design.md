@@ -30,4 +30,6 @@ Collision layout:
 
 ![Controls](https://github.com/user-attachments/assets/cc79b797-22fd-4ac6-a780-eea2e9939a7f)
 
-
+* **Move:** W, A, S, D
+* **Shoot:** Arrow keys (↑, ↓, ←, →)
+* **Use Item:** Space
