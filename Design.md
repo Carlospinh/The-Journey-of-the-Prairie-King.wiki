@@ -25,7 +25,11 @@ Collision layout:
 ***
 ### **GAMEPLAY**
 
+The king of the prairie faces three different stages during the game (in the original mini-game there are 13 levels but in the project only 10 with their particular challenges will be worked on). The map contains 4 entrances centred on each side.
+Enemies and bosses get stronger and faster as you progress through the game. Collecting is very important to beat the levels, just like the coins that appear when you kill enemies, they are used to buy power-ups that will help you escape and collect more items. Luck has no effect on the game. 
+When you beat the game without dying once you get the achievement ‘Fector's Challenge’. You appear in the game with three lives and gain more as you progress through the game. Your lives are removed as an enemy hits you, until you run out of lives and die with the next hit.
 
+***
 ### **CONTROLS**
 
 ![Controls](https://github.com/user-attachments/assets/cc79b797-22fd-4ac6-a780-eea2e9939a7f)
