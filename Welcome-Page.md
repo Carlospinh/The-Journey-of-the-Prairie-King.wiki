@@ -15,9 +15,15 @@ Journey of the Prairie King is a minigame featured in Stardew Valley. Players ta
 1. Welcome page
 > - Description
 > - Students / Github Acc
-> 
+> - Index
+
 2. General analysis
+> - Genre
+> - Similar Games
+> - History of the game
+
 3. Design
+> - 
 4. UI
 5. Audio
 6. Art
