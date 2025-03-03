@@ -12,18 +12,33 @@ Journey of the Prairie King is a minigame featured in Stardew Valley. Players ta
 
 ## Index of sections
 
-1. Welcome page
+1. [Welcome Page](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/wiki/Welcome-Page)
 > - Description
 > - Students / Github Acc
 > - Index
 
-2. General analysis
+2. [General Analysis](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/wiki/General-analysis)
 > - Genre
 > - Similar Games
-> - History of the game
+> - History Of The Game
 
-3. Design
-> - 
-4. UI
-5. Audio
-6. Art
+3. [Design](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/wiki/Design)
+> - Narrative Structure
+> - Level Analysis
+> - Gameplay
+> - Controls
+
+4. [UI](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/wiki/UI)
+> - Workflow Of Menus
+> - HUD Analysis
+> - Sprite sheet
+
+5. [Audio](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/wiki/Audio)
+> - Music
+> - FX
+> - Audio Links
+
+6. [Art](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/wiki/Art)
+> - Mood analysis
+> - Sprites
+> - Level Art
