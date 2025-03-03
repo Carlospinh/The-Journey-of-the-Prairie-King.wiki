@@ -3,3 +3,21 @@
 Journey of the Prairie King is a minigame featured in Stardew Valley. Players take on the role of a gunslinger fighting waves of enemies across different levels, using power-ups and upgrades to survive. With retro pixel-art graphics and a Wild West theme, it offers an arcade-style experience within the main game.
 
 ![image](https://github.com/user-attachments/assets/4be219d1-e76d-4d4d-a985-150eb08efd33)
+
+## Students Involved / Github Accounts:
+
+* Carlos Pinheiro Carrió ([Carlospinh](https://github.com/Carlospinh))
+* Marc Pladellorens Pérez ([MarcPladellorensPerez](https://github.com/MarcPladellorensPerez))
+* Ismael el Khassal Garnan ([ismaelkhassal](https://github.com/ismaelkhassal))
+
+## Index of sections
+
+1. Welcome page
+> - Description
+> - Students / Github Acc
+> 
+2. General analysis
+3. Design
+4. UI
+5. Audio
+6. Art
