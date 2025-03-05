@@ -10,6 +10,8 @@ The settings menu allows players to adjust sound, music, and control settings. I
 * Pause Menu:
 The pause menu can be accessed during gameplay, allowing players to pause the game, adjust settings, or quit back to the main menu.
 
+![](https://www.spriters-resource.com/resources/sheets/79/82481.png?updated=1472881421)
+
 ***
 
 ### **HUD Analysis (In-Game UI)**
