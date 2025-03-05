@@ -1,7 +1,8 @@
 ### **Music**
 Each room in the game will feature its own unique ambient music to match the theme and atmosphere of the environment. For example, the Desert room will have a western-inspired track with guitar and percussion to evoke a feeling of adventure and tension, while the Forest room will feature a softer, more tranquil tune with subtle tension. The Cemetery room, being darker and more eerie, will have a haunting melody with a slower tempo, creating an ominous mood as the player progresses. These music tracks help immerse the player in the different settings, enhancing the overall experience and emotional tone of the game.
 
-* LEVEL 1. Desert Theme: Track accompanying the first level of the game. With a western guitar and percussion, it creates a tense yet adventurous atmosphere. The music helps immerse the player in the desert, the game's first environment.
+* LEVEL 1: Desert Theme
+Track accompanying the first level of the game. With a western guitar and percussion, it creates a tense yet adventurous atmosphere. The music helps immerse the player in the desert, the game's first environment.
 * LEVEL 2. Forest Theme: This track has a slower rhythm, with soft elements but with tension in the transitions. Perfect for the second stage of the game, where the player moves to a more lush environment.
 * LEVEL 3. Cemetery Theme: For the final phase, the music takes on a darker and more mysterious tone, with synthesizers and slow melodies that complement the more ominous and challenging setting.
 * LEVEL 4
