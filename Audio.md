@@ -3,26 +3,20 @@ Each room in the game will feature its own unique ambient music to match the the
 
 ![](https://i.ytimg.com/vi/hjfUwGkC0os/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGBMgUih_MA8=&rs=AOn4CLDJwGnPzWc0edZ-uu2iNTXj6jGz6A)
 
-* LEVEL 1: Desert Theme:
-Track accompanying the first level of the game. With a western guitar and percussion, it creates a tense yet adventurous atmosphere. The music helps immerse the player in the desert, the game's first environment.
-* LEVEL 2. Forest Theme:
-A slower rhythm track with soft elements but building tension in the transitions. Perfect for the second stage, where the player enters a more lush and peaceful environment, though with subtle danger lurking.
-* LEVEL 3. Swamp Theme:
-A dark, moody track with swampy sounds like water dripping and distant creatures, emphasizing a more mysterious and challenging environment as the player moves forward.
-* LEVEL 4. Canyon Theme:
-This level's track features deep, resonant tones, with percussive elements that give a sense of the deep canyons and rugged terrain, filled with danger and adventure.
-* LEVEL 5. Night Theme:
-A quieter, more atmospheric piece to accompany the night level. The music is haunting yet beautiful, with eerie undertones that fit the quiet, nighttime atmosphere.
-* LEVEL 6. Mine Theme:
-A track with a rhythmic, hammering beat that reflects the sound of working in a mine. It’s tense and industrial, with a sense of danger and discovery.
-* LEVEL 7. Village Theme:
-The music here is lighter and more cheerful, reflecting a small town or village feel, with acoustic instruments evoking a sense of calm and peacefulness as the player travels through a more settled environment.
-* LEVEL 8. Ruins Theme:
-A darker, more melancholic track that brings to life the ruins of an ancient civilization, with slow, reverberating notes and a feeling of mystery.
-* LEVEL 9. Snowy Theme:
-A cold and atmospheric theme featuring light, crisp tones that evoke the feeling of walking through a snowy wilderness. The music is light but with a feeling of isolation.
-* LEVEL 10. Boss Battle Theme: 
-An energetic track filled with guitars and drums, designed to intensify the boss fights.
+** First Stage - Prairie Theme
+* LEVEL 1 - LEVEL 4: Prairie Theme:
+These levels share the same prairie-themed track, capturing the feeling of a western landscape with a rhythmic and adventurous melody. As the player progresses through these four levels, the music keeps the western vibe, creating a cohesive atmosphere throughout the Prairie stage.
+
+* LEVEL 5: Boss Battle Theme
+The first boss battle occurs at the end of the Prairie stage. The track changes to a more intense, energetic theme filled with guitars and drums, elevating the tension and challenge of the fight.
+
+** Second Stage - Forest Theme
+* LEVEL 6 - LEVEL 9: Forest Theme
+These levels share the same forest-themed track, providing a mysterious and atmospheric feel as the player explores the forest environment. The music has a slower, yet tense rhythm, evolving as the player moves deeper into the forest.
+
+* LEVEL 10: Boss Battle Theme
+The final battle occurs at the end of the Forest stage, and the music shifts to the energetic and intense boss battle theme. This track, filled with guitars and drums, intensifies the excitement and challenge for the player in the final confrontation.
+
 
 ***
 
