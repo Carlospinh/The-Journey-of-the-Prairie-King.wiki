@@ -4,13 +4,13 @@ Each room in the game will feature its own unique ambient music to match the the
 1. Desert Theme: Track accompanying the first level of the game. With a western guitar and percussion, it creates a tense yet adventurous atmosphere. The music helps immerse the player in the desert, the game's first environment.
 2. Forest Theme: This track has a slower rhythm, with soft elements but with tension in the transitions. Perfect for the second stage of the game, where the player moves to a more lush environment.
 3. Cemetery Theme: For the final phase, the music takes on a darker and more mysterious tone, with synthesizers and slow melodies that complement the more ominous and challenging setting.
-4. Boss Battle Theme: An energetic track filled with guitars and drums, designed to intensify the boss fights.
+4.
 5. 
 6. 
 7.
 8.
 9.
-10.
+10. Boss Battle Theme: An energetic track filled with guitars and drums, designed to intensify the boss fights.
 
 ***
 
