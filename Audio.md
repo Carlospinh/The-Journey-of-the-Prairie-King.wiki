@@ -1,5 +1,7 @@
 ### **Music**
-Each room in the game will feature its own unique ambient music to match the theme and atmosphere of the environment. For example, the Desert room will have a western-inspired track with guitar and percussion to evoke a feeling of adventure and tension, while the Forest room will feature a softer, more tranquil tune with subtle tension. The Cemetery room, being darker and more eerie, will have a haunting melody with a slower tempo, creating an ominous mood as the player progresses. These music tracks help immerse the player in the different settings, enhancing the overall experience and emotional tone of the game.
+Each stage in the game will have its own ambient music that reflects the theme and atmosphere of the environment. The music for each stage will remain consistent throughout the levels, creating a unique experience for the player. Only in the final levels of each stage, when facing the final boss, will the music shift to a more intense and energetic theme. This helps immerse the player in the different settings and enhances the overall experience of the game.
+
+![](https://i.imgur.com/L9hkgZY.png)
 
 # **First Stage - Prairie Theme**
 * LEVEL 1 - LEVEL 4: Prairie Theme:
@@ -15,7 +17,6 @@ These levels share the same forest-themed track, providing a mysterious and atmo
 * LEVEL 10: Boss Battle Theme
 The final battle occurs at the end of the Forest stage, and the music shifts to the energetic and intense boss battle theme. This track, filled with guitars and drums, intensifies the excitement and challenge for the player in the final confrontation.
 
-![](https://imgur.com/L9hkgZY)
 ***
 
 ### **FX (Sound Effects)**
