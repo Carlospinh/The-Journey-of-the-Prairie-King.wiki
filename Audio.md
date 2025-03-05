@@ -3,7 +3,7 @@ Each stage in the game will have its own ambient music that reflects the theme a
 
 ![](https://i.imgur.com/L9hkgZY.png)
 
-# **First Stage - Prairie Theme**
+#### **First Stage - Prairie Theme**
 * LEVEL 1 - LEVEL 4: Prairie Theme:
 These levels share the same prairie-themed track, capturing the feeling of a western landscape with a rhythmic and adventurous melody. As the player progresses through these four levels, the music keeps the western vibe, creating a cohesive atmosphere throughout the Prairie stage.
 
