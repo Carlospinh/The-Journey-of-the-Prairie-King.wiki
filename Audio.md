@@ -32,6 +32,8 @@ A deeper, more profound sound when a boss appears, adding a sense of power.
 The sound when the player takes damage, like a heavy hit or impact reaction.
 * Coin Pickup Sound: 
 A classic sound of coins being collected in arcade games to reinforce the action of collecting points.
+* Walking Sound:
+The sound of the player's footsteps when moving. A rhythmic and consistent noise, mimicking the pace of walking across the terrain.
 
 ### **Audio Links List**
 * Music:
@@ -39,3 +41,10 @@ A classic sound of coins being collected in arcade games to reinforce the action
   * [Forest Stage Theme - Level 6-9](https://drive.google.com/file/d/1aru10Ea9Lkn2KpS1YLbRMLwBbAhVZz0w/view?usp=sharing)
   * [Boss Battle Theme - Level 5&10](https://drive.google.com/file/d/1O9hNILWjHmgxIbp9UwuJ9PFhUzxUbkHF/view?usp=sharing)
 * Sound Effects:
+  * [Gunshot Sound](https://drive.google.com/file/d/1AVqU-rqX7OyXDXPiqBBnZ9olLf5n8qz8/view?usp=sharing)
+  * [Enemy Hit Sound](https://drive.google.com/file/d/1_QiAsql7bbQuSBzaamSTXH0AFUQDBnmj/view?usp=sharing)
+  * [Item Pickup Sound](https://drive.google.com/file/d/1hRvl5CPgWI-4QEBhoG1EgQjrmobl8xkA/view?usp=sharing)
+  * [Boss Sound](https://drive.google.com/file/d/1SHGgVC2qhepAycrOlhMwin-MVYaQKGZB/view?usp=sharing)
+  * [Player Hit Sound](https://drive.google.com/file/d/1T5mWLCutVgp9X6gwrrmfgg5KHLXI3Mu1/view?usp=sharing)
+  * [Coin Pickup Sound](https://drive.google.com/file/d/1vSMe16R2TM3VLtEMSmfq3tkwfrZ9JkNO/view?usp=sharing)
+  * [Walking Sound](https://drive.google.com/file/d/1SmJ7xccu_mzfAm44hAspKz7moA4fijtB/view?usp=sharing)
