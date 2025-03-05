@@ -10,7 +10,7 @@ These levels share the same prairie-themed track, capturing the feeling of a wes
 * LEVEL 5: Boss Battle Theme
 The first boss battle occurs at the end of the Prairie stage. The track changes to a more intense, energetic theme filled with guitars and drums, elevating the tension and challenge of the fight.
 
-# **Second Stage - Forest Theme**
+#### **Second Stage - Forest Theme**
 * LEVEL 6 - LEVEL 9: Forest Theme
 These levels share the same forest-themed track, providing a mysterious and atmospheric feel as the player explores the forest environment. The music has a slower, yet tense rhythm, evolving as the player moves deeper into the forest.
 
