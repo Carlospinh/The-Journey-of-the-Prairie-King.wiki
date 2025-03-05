@@ -3,14 +3,14 @@ Each room in the game will feature its own unique ambient music to match the the
 
 ![](https://i.ytimg.com/vi/hjfUwGkC0os/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGBMgUih_MA8=&rs=AOn4CLDJwGnPzWc0edZ-uu2iNTXj6jGz6A)
 
-** First Stage - Prairie Theme **
+# **First Stage - Prairie Theme**
 * LEVEL 1 - LEVEL 4: Prairie Theme:
 These levels share the same prairie-themed track, capturing the feeling of a western landscape with a rhythmic and adventurous melody. As the player progresses through these four levels, the music keeps the western vibe, creating a cohesive atmosphere throughout the Prairie stage.
 
 * LEVEL 5: Boss Battle Theme
 The first boss battle occurs at the end of the Prairie stage. The track changes to a more intense, energetic theme filled with guitars and drums, elevating the tension and challenge of the fight.
 
-** Second Stage - Forest Theme **
+# **Second Stage - Forest Theme**
 * LEVEL 6 - LEVEL 9: Forest Theme
 These levels share the same forest-themed track, providing a mysterious and atmospheric feel as the player explores the forest environment. The music has a slower, yet tense rhythm, evolving as the player moves deeper into the forest.
 
