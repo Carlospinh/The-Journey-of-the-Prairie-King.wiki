@@ -35,4 +35,7 @@ A classic sound of coins being collected in arcade games to reinforce the action
 
 ### **Audio Links List**
 * Music:
+* * [Prarire Stage Theme - Level 1-4](https://drive.google.com/file/d/1PZQcBBHuItis4-_xs1FTm9faZPl9D_Kj/view?usp=sharing)
+* * [Forest Stage Theme - Level 6-9](https://drive.google.com/file/d/1aru10Ea9Lkn2KpS1YLbRMLwBbAhVZz0w/view?usp=sharing)
+* * [Boss Battle Theme - Level 5&10](https://drive.google.com/file/d/1O9hNILWjHmgxIbp9UwuJ9PFhUzxUbkHF/view?usp=sharing)
 * Sound Effects:
