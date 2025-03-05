@@ -1,17 +1,26 @@
 ### **Music**
 Each room in the game will feature its own unique ambient music to match the theme and atmosphere of the environment. For example, the Desert room will have a western-inspired track with guitar and percussion to evoke a feeling of adventure and tension, while the Forest room will feature a softer, more tranquil tune with subtle tension. The Cemetery room, being darker and more eerie, will have a haunting melody with a slower tempo, creating an ominous mood as the player progresses. These music tracks help immerse the player in the different settings, enhancing the overall experience and emotional tone of the game.
 
-* LEVEL 1: Desert Theme
+* LEVEL 1: Desert Theme:
 Track accompanying the first level of the game. With a western guitar and percussion, it creates a tense yet adventurous atmosphere. The music helps immerse the player in the desert, the game's first environment.
-* LEVEL 2. Forest Theme: This track has a slower rhythm, with soft elements but with tension in the transitions. Perfect for the second stage of the game, where the player moves to a more lush environment.
-* LEVEL 3. Cemetery Theme: For the final phase, the music takes on a darker and more mysterious tone, with synthesizers and slow melodies that complement the more ominous and challenging setting.
-* LEVEL 4
-* LEVEL 5
-* LEVEL 6
-* LEVEL 7
-* LEVEL 8
-* LEVEL 9
-* LEVEL 10. Boss Battle Theme: An energetic track filled with guitars and drums, designed to intensify the boss fights.
+* LEVEL 2. Forest Theme:
+A slower rhythm track with soft elements but building tension in the transitions. Perfect for the second stage, where the player enters a more lush and peaceful environment, though with subtle danger lurking.
+* LEVEL 3. Swamp Theme:
+A dark, moody track with swampy sounds like water dripping and distant creatures, emphasizing a more mysterious and challenging environment as the player moves forward.
+* LEVEL 4. Canyon Theme:
+This level's track features deep, resonant tones, with percussive elements that give a sense of the deep canyons and rugged terrain, filled with danger and adventure.
+* LEVEL 5. Night Theme:
+A quieter, more atmospheric piece to accompany the night level. The music is haunting yet beautiful, with eerie undertones that fit the quiet, nighttime atmosphere.
+* LEVEL 6. Mine Theme:
+A track with a rhythmic, hammering beat that reflects the sound of working in a mine. It’s tense and industrial, with a sense of danger and discovery.
+* LEVEL 7. Village Theme:
+The music here is lighter and more cheerful, reflecting a small town or village feel, with acoustic instruments evoking a sense of calm and peacefulness as the player travels through a more settled environment.
+* LEVEL 8. Ruins Theme:
+A darker, more melancholic track that brings to life the ruins of an ancient civilization, with slow, reverberating notes and a feeling of mystery.
+* LEVEL 9. Snowy Theme:
+A cold and atmospheric theme featuring light, crisp tones that evoke the feeling of walking through a snowy wilderness. The music is light but with a feeling of isolation.
+* LEVEL 10. Boss Battle Theme: 
+An energetic track filled with guitars and drums, designed to intensify the boss fights.
 
 ***
 
