@@ -35,6 +35,8 @@ A classic sound of coins being collected in arcade games to reinforce the action
 * Walking Sound:
 The sound of the player's footsteps when moving. A rhythmic and consistent noise, mimicking the pace of walking across the terrain.
 
+***
+
 ### **Audio Links List**
 * Music:
   * [Prarire Stage Theme - Level 1-4](https://drive.google.com/file/d/1PZQcBBHuItis4-_xs1FTm9faZPl9D_Kj/view?usp=sharing)
