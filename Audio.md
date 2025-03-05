@@ -15,7 +15,7 @@ These levels share the same forest-themed track, providing a mysterious and atmo
 * LEVEL 10: Boss Battle Theme
 The final battle occurs at the end of the Forest stage, and the music shifts to the energetic and intense boss battle theme. This track, filled with guitars and drums, intensifies the excitement and challenge for the player in the final confrontation.
 
-![](https://drive.google.com/file/d/1E4xzlTioRt8b-dk1HidCqjs-A0y6nKtI/view?usp=sharing)
+![](https://imgur.com/a/wITYZAb)
 ***
 
 ### **FX (Sound Effects)**
