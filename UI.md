@@ -33,6 +33,7 @@ A small icon in the top right corner shows the weapon the player is using, and t
 * Mini-Map:
 A mini-map appears in the bottom right corner, showing the layout of the current level. It indicates enemy positions, obstacles, and key locations such as exits or power-up locations.
 
+![](https://i.ytimg.com/vi/0AjchLheDxw/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AHUBoAC4AOKAgwIABABGFcgcigWMA8=&rs=AOn4CLB8ocxucAL4GoHupnFsWFs5HuF9Vg)
 ***
 
 ### **Sprite Sheet of All UI Elements**
