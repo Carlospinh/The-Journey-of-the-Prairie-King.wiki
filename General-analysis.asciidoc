@@ -13,7 +13,7 @@ These are some of the other very similar games:
 
 4. Harvest Moon: The Winds of Anthos
 
-![image](https://github.com/user-attachments/assets/5daae54e-77c7-48ee-b7c9-097cc1dffedb)
+image::https://forum-files-playcanvas-com.s3.dualstack.eu-west-1.amazonaws.com/original/3X/8/3/8359796bbd9b4380ec5963138b2c9cbbbd08c443.jpeg[.]
 
 
 ***
@@ -36,5 +36,5 @@ History of Editions
 
 ![image](https://github.com/user-attachments/assets/6d623d43-b6ad-4943-91f3-589e73b0300a)
 
-image::https://media.gq.com/photos/5ab085afa3a5ca214d8baf6e/1:1/w_1171,h_1171,c_limit/eric_barone_gq20180319_11.jpg[fñdjnljdf]
+image::https://media.gq.com/photos/5ab085afa3a5ca214d8baf6e/1:1/w_1171,h_1171,c_limit/eric_barone_gq20180319_11.jpg[.]
 
