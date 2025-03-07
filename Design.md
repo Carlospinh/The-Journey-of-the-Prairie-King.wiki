@@ -20,14 +20,14 @@ LEVEL 2
  - Enemies: The Desert Lizardmen
  - Bosses: None
  - Collision layout: Barricades in the corners
-* LEVEL 3
+LEVEL 3
  - Difficulty: Easy
  - New Items: None
  - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
  - Enemies: The Desert Lizardmen
  - Bosses: The Lizardman Spikehead
  - Collision layout: Barricades infront of the spawn areas
-* LEVEL 4
+LEVEL 4
  - Difficulty: Easy
  - New Items: None
  - New character: The happy gopher 
@@ -35,28 +35,28 @@ LEVEL 2
  - Enemies: The Lizard Demon
  - Bosses: The Lizardman Spikehead 
  - Collision layout: Close barricade
-* LEVEL 5
+LEVEL 5
  - Difficulty: Easy
  - New Items: None
  - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
  - Enemies: The Lizard Demon
  - Bosses: The Cowboy
  - Collision layout: River
-* LEVEL 6
+LEVEL 6
  - Difficulty: Medium
  - New Items: None
  - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
  - Enemies: The Rush-Room, Poison Moths
  - Bosses: None
  - Collision layout: Forest Stage
-* LEVEL 7
+LEVEL 7
  - Difficulty: Medium
  - New Items: None
  - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
  - Enemies: None
  - Bosses: None
  - Collision layout: Forest Stage and trees displayed
-* LEVEL 8
+LEVEL 8
  - Difficulty: Medium
  - New Items: None
  - Characters: The happy gopher 
@@ -64,7 +64,7 @@ LEVEL 2
  - Enemies: The Rush-Room, demons lizards and the poison moths.
  - Bosses: None
  - Collision layout: Forest Stage and three bridges displayed
-* LEVEL 9
+LEVEL 9
  - Difficulty: Medium
  - New Items: None
  - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
@@ -72,7 +72,7 @@ LEVEL 2
  - Bosses: Fector
  - Collision layout: Forest Stage with river
 
-* LEVEL 10
+LEVEL 10
  - Difficulty: Difficult
  - New Items: None
  - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
