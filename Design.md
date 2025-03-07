@@ -6,15 +6,34 @@ The story behind the game is based on a western cowboy trying to escape and adva
 
 ### **LEVEL ANALYSIS**
 * LEVEL 1
-Difficulty: easy
-Items:
-Power-ups:
-Enemies:
-Bosses:
-Collision layout:
+Difficulty: Easy
+New Items: Coins
+Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+Enemies: The Desert Lizardmen
+Bosses: None
+Collision layout: No structures 
+
 * LEVEL 2
+Difficulty: Easy
+New Items: The merchant
+Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+Enemies: The Desert Lizardmen
+Bosses: None
+Collision layout: Barricades in the corners
 * LEVEL 3
+Difficulty: Easy
+New Items: None
+Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+Enemies: The Desert Lizardmen
+Bosses: The Lizardman Spikehead
+Collision layout: Barricades infront of the spawn areas
 * LEVEL 4
+Difficulty: Easy
+New Items: None
+Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+Enemies: The Desert Lizardmen
+Bosses: The Lizardman Spikehead
+Collision layout: Barricades infront of the spawn areas
 * LEVEL 5
 * LEVEL 6
 * LEVEL 7
