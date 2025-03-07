@@ -10,7 +10,7 @@ The settings menu allows players to adjust sound, music, and control settings. I
 * Pause Menu:
 The pause menu can be accessed during gameplay, allowing players to pause the game, adjust settings, or quit back to the main menu.
 
-![](https://www.spriters-resource.com/resources/sheets/79/82481.png?updated=1472881421)
+fotoooo
 
 ***
 
@@ -51,3 +51,5 @@ Buttons in the menus are simple and easy to navigate. They are designed to look 
   * Weapon Icons: A small, pixelated icon of the weapon currently equipped by the player, along with the ammo count, is shown in the top right of the screen.
 * Level Transition Screens:
 When transitioning between levels, the screen flashes with a brief animation, giving the player a sense of progression. The background of this screen is simple, featuring a scene from the current environment (prairie or forest) and a message stating "Level X" or "Boss Fight."
+
+![](https://www.spriters-resource.com/resources/sheets/79/82481.png?updated=1472881421)
