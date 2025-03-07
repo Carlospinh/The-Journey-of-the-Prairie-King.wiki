@@ -67,14 +67,18 @@ Collision layout: Forest Stage and three bridges displayed
 * LEVEL 9
 Difficulty: Medium
 New Items: None
-Characters: The happy gopher 
 Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: The Rush-Room, demons lizards and the poison moths.
-Bosses: None
-Collision layout: Forest Stage and three bridges displayed
+Enemies: None
+Bosses: Fector
+Collision layout: Forest Stage with river
 
 * LEVEL 10
-
+Difficulty: Difficult
+New Items: None
+Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+Enemies: The Shambling Mummy, Flying Demons
+Bosses: None
+Collision layout: Graveyard with tombstones
 ***
 ### **GAMEPLAY**
 
