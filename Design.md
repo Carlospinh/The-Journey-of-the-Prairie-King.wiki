@@ -41,8 +41,9 @@ When you beat the game without dying once you get the achievement ‘Fector's Ch
 ### VIDEO GAME CONSOLE
 * **Move:** Left joystick/D-pad
 * **Shoot:** Right joystick or A/B/X/Y (Triangle, Circle, Cross, Square on PlayStation)
-* **Use Item:** X
+* **Use Item:** R2
 
 ### MOBILE
 * **Move:** Left transparent circle
 * **Shoot:** Right transparent circle
+* **Use Item:** (use item button)
