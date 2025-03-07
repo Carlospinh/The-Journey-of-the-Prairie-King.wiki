@@ -35,6 +35,8 @@ A classic sound of coins being collected in arcade games to reinforce the action
 * Walking Sound:
 The sound of the player's footsteps when moving. A rhythmic and consistent noise, mimicking the pace of walking across the terrain.
 
+![image](https://github.com/user-attachments/assets/ae740be0-b845-49e2-ae85-87da42821b2c)
+
 ***
 
 ### **Audio Links List**
