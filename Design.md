@@ -5,80 +5,80 @@ The story behind the game is based on a western cowboy trying to escape and adva
 ***
 
 ### **LEVEL ANALYSIS**
-* LEVEL 1
-* Difficulty: Easy
-* New Items: Coins
-* Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-* Enemies: The Desert Lizardmen
-* Bosses: None
-* Collision layout: No structures 
+LEVEL 1
+ - Difficulty: Easy
+ - New Items: Coins
+ - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+- Enemies: The Desert Lizardmen
+ - Bosses: None
+ - Collision layout: No structures 
 
 * LEVEL 2
-Difficulty: Easy
-New Items: The merchant
-Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: The Desert Lizardmen
-Bosses: None
-Collision layout: Barricades in the corners
+ - Difficulty: Easy
+ - New Items: The merchant
+ - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+ - Enemies: The Desert Lizardmen
+ - Bosses: None
+ - Collision layout: Barricades in the corners
 * LEVEL 3
-Difficulty: Easy
-New Items: None
-Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: The Desert Lizardmen
-Bosses: The Lizardman Spikehead
-Collision layout: Barricades infront of the spawn areas
+ - Difficulty: Easy
+ - New Items: None
+ - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+ - Enemies: The Desert Lizardmen
+ - Bosses: The Lizardman Spikehead
+ - Collision layout: Barricades infront of the spawn areas
 * LEVEL 4
-Difficulty: Easy
-New Items: None
-New character: The happy gopher 
-Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: The Lizard Demon
-Bosses: The Lizardman Spikehead 
-Collision layout: Close barricade
+ - Difficulty: Easy
+ - New Items: None
+ - New character: The happy gopher 
+ - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+ - Enemies: The Lizard Demon
+ - Bosses: The Lizardman Spikehead 
+ - Collision layout: Close barricade
 * LEVEL 5
-Difficulty: Easy
-New Items: None
-Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: The Lizard Demon
-Bosses: The Cowboy
-Collision layout: River
+ - Difficulty: Easy
+ - New Items: None
+ - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+ - Enemies: The Lizard Demon
+ - Bosses: The Cowboy
+ - Collision layout: River
 * LEVEL 6
-Difficulty: Medium
-New Items: None
-Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: The Rush-Room, Poison Moths
-Bosses: None
-Collision layout: Forest Stage
+ - Difficulty: Medium
+ - New Items: None
+ - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+ - Enemies: The Rush-Room, Poison Moths
+ - Bosses: None
+ - Collision layout: Forest Stage
 * LEVEL 7
-Difficulty: Medium
-New Items: None
-Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: None
-Bosses: None
-Collision layout: Forest Stage and trees displayed
+ - Difficulty: Medium
+ - New Items: None
+ - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+ - Enemies: None
+ - Bosses: None
+ - Collision layout: Forest Stage and trees displayed
 * LEVEL 8
-Difficulty: Medium
-New Items: None
-Characters: The happy gopher 
-Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: The Rush-Room, demons lizards and the poison moths.
-Bosses: None
-Collision layout: Forest Stage and three bridges displayed
+ - Difficulty: Medium
+ - New Items: None
+ - Characters: The happy gopher 
+ - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+ - Enemies: The Rush-Room, demons lizards and the poison moths.
+ - Bosses: None
+ - Collision layout: Forest Stage and three bridges displayed
 * LEVEL 9
-Difficulty: Medium
-New Items: None
-Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: None
-Bosses: Fector
-Collision layout: Forest Stage with river
+ - Difficulty: Medium
+ - New Items: None
+ - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+ - Enemies: None
+ - Bosses: Fector
+ - Collision layout: Forest Stage with river
 
 * LEVEL 10
-Difficulty: Difficult
-New Items: None
-Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: The Shambling Mummy, Flying Demons
-Bosses: None
-Collision layout: Graveyard with tombstones
+ - Difficulty: Difficult
+ - New Items: None
+ - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+ - Enemies: The Shambling Mummy, Flying Demons
+ - Bosses: None
+ - Collision layout: Graveyard with tombstones
 ***
 ### **GAMEPLAY**
 
