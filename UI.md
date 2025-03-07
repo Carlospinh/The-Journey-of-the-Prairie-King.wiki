@@ -10,11 +10,7 @@ The settings menu allows players to adjust sound, music, and control settings. I
 * Pause Menu:
 The pause menu can be accessed during gameplay, allowing players to pause the game, adjust settings, or quit back to the main menu.
 
-![image](https://github.com/user-attachments/assets/e6b7a792-8de8-4de8-9e93-4fd7efaf042f)
-
-![image](https://github.com/user-attachments/assets/6f9916d3-046e-472b-a264-dd4fb45458a1)
-
-![image](https://github.com/user-attachments/assets/f55464a3-9ccb-41c6-82f7-ca209c971517)
+![image](https://github.com/user-attachments/assets/e6b7a792-8de8-4de8-9e93-4fd7efaf042f) ![image](https://github.com/user-attachments/assets/6f9916d3-046e-472b-a264-dd4fb45458a1) ![image](https://github.com/user-attachments/assets/f55464a3-9ccb-41c6-82f7-ca209c971517)
 
 ***
 
