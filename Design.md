@@ -33,7 +33,16 @@ When you beat the game without dying once you get the achievement ‘Fector's Ch
 ### **CONTROLS**
 
 ![image](https://github.com/user-attachments/assets/56eddf44-927f-4520-96d9-033b2e15af88)
-
+### PC
 * **Move:** W _(UP)_, A _(Left)_, S _(Down)_, D _(Right)_
 * **Shoot:** Arrow keys (↑, ↓, ←, →)
 * **Use Item:** Space
+
+### VIDEO GAME CONSOLE
+* **Move:** Left joystick/D-pad
+* **Shoot:** Right joystick or A/B/X/Y (Triangle, Circle, Cross, Square on PlayStation)
+* **Use Item:** X
+
+### MOBILE
+* **Move:** Left transparent circle
+* **Shoot:** Right transparent circle
