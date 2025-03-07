@@ -20,6 +20,7 @@ LEVEL 2
  - Enemies: The Desert Lizardmen
  - Bosses: None
  - Collision layout: Barricades in the corners
+
 LEVEL 3
  - Difficulty: Easy
  - New Items: None
@@ -27,6 +28,7 @@ LEVEL 3
  - Enemies: The Desert Lizardmen
  - Bosses: The Lizardman Spikehead
  - Collision layout: Barricades infront of the spawn areas
+
 LEVEL 4
  - Difficulty: Easy
  - New Items: None
@@ -35,6 +37,7 @@ LEVEL 4
  - Enemies: The Lizard Demon
  - Bosses: The Lizardman Spikehead 
  - Collision layout: Close barricade
+
 LEVEL 5
  - Difficulty: Easy
  - New Items: None
@@ -42,6 +45,7 @@ LEVEL 5
  - Enemies: The Lizard Demon
  - Bosses: The Cowboy
  - Collision layout: River
+
 LEVEL 6
  - Difficulty: Medium
  - New Items: None
@@ -49,6 +53,7 @@ LEVEL 6
  - Enemies: The Rush-Room, Poison Moths
  - Bosses: None
  - Collision layout: Forest Stage
+
 LEVEL 7
  - Difficulty: Medium
  - New Items: None
@@ -56,6 +61,7 @@ LEVEL 7
  - Enemies: None
  - Bosses: None
  - Collision layout: Forest Stage and trees displayed
+
 LEVEL 8
  - Difficulty: Medium
  - New Items: None
@@ -64,6 +70,7 @@ LEVEL 8
  - Enemies: The Rush-Room, demons lizards and the poison moths.
  - Bosses: None
  - Collision layout: Forest Stage and three bridges displayed
+
 LEVEL 9
  - Difficulty: Medium
  - New Items: None
