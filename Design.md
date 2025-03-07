@@ -30,15 +30,49 @@ Collision layout: Barricades infront of the spawn areas
 * LEVEL 4
 Difficulty: Easy
 New Items: None
+New character: The happy gopher 
 Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
-Enemies: The Desert Lizardmen
-Bosses: The Lizardman Spikehead
-Collision layout: Barricades infront of the spawn areas
+Enemies: The Lizard Demon
+Bosses: The Lizardman Spikehead 
+Collision layout: Close barricade
 * LEVEL 5
+Difficulty: Easy
+New Items: None
+Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+Enemies: The Lizard Demon
+Bosses: The Cowboy
+Collision layout: River
 * LEVEL 6
+Difficulty: Medium
+New Items: None
+Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+Enemies: The Rush-Room, Poison Moths
+Bosses: None
+Collision layout: Forest Stage
 * LEVEL 7
+Difficulty: Medium
+New Items: None
+Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+Enemies: None
+Bosses: None
+Collision layout: Forest Stage and trees displayed
 * LEVEL 8
+Difficulty: Medium
+New Items: None
+Characters: The happy gopher 
+Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+Enemies: The Rush-Room, demons lizards and the poison moths.
+Bosses: None
+Collision layout: Forest Stage and three bridges displayed
 * LEVEL 9
+Difficulty: Medium
+New Items: None
+Characters: The happy gopher 
+Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
+Enemies: The Rush-Room, demons lizards and the poison moths.
+Bosses: None
+Collision layout: Forest Stage and three bridges displayed
+
 * LEVEL 10
 
 ***
