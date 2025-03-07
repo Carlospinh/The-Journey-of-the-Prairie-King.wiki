@@ -52,4 +52,4 @@ Buttons in the menus are simple and easy to navigate. They are designed to look 
 * Level Transition Screens:
 When transitioning between levels, the screen flashes with a brief animation, giving the player a sense of progression. The background of this screen is simple, featuring a scene from the current environment (prairie or forest) and a message stating "Level X" or "Boss Fight."
 
-![](https://www.spriters-resource.com/resources/sheets/79/82481.png?updated=1472881421)
+                      ![](https://www.spriters-resource.com/resources/sheets/79/82481.png?updated=1472881421)
