@@ -13,7 +13,7 @@ LEVEL 1
  - Bosses: None
  - Collision layout: No structures 
 
-* LEVEL 2
+LEVEL 2
  - Difficulty: Easy
  - New Items: The merchant
  - Power-ups: Coffee, Shotgun, Ammo Sash, Wagon Wheel, Sheriff's Star, Ninja-Box, Power Tablet, Skull-Nuke, 1-Up.
