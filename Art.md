@@ -4,4 +4,4 @@ As the proposed game is a mini-arcade game within the title ‘Stardew Valley’
 ![image](https://github.com/user-attachments/assets/98a9188e-5c1a-4e1a-a763-2e567ce77149)
 
 ![](https://www.spriters-resource.com/resources/sheets/79/82481.png?updated=1472881421)
-
+![image](https://github.com/user-attachments/assets/702e2ac8-55a3-4fe0-baf2-d11e0cf671c7)
