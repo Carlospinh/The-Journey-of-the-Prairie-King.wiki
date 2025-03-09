@@ -1,4 +1,4 @@
-### **Music**
+### **Music** 
 Each stage in the game will have its own ambient music that reflects the theme and atmosphere of the environment. The music for each stage will remain consistent throughout the levels, creating a unique experience for the player. Only in the final levels of each stage, when facing the final boss, will the music shift to a more intense and energetic theme. This helps immerse the player in the different settings and enhances the overall experience of the game.
 
 ![](https://i.imgur.com/L9hkgZY.png)
