@@ -5,3 +5,6 @@ As the proposed game is a mini-arcade game within the title ‘Stardew Valley’
 
 ![](https://www.spriters-resource.com/resources/sheets/79/82481.png?updated=1472881421)
 ![image](https://github.com/user-attachments/assets/702e2ac8-55a3-4fe0-baf2-d11e0cf671c7)
+
+### **WEBGRAFIA**
+https://stardewvalleywiki.com/Category:Journey_of_the_Prairie_King_images
