@@ -111,3 +111,7 @@ When you beat the game without dying once you get the achievement ‘Fector's Ch
 * **Move:** Left transparent circle
 * **Shoot:** Right transparent circle
 * **Use Item:** (use item button)
+
+### **WEBGRAFIA**
+https://www.cbr.com/stardew-valley-journey-of-the-prairie-king-guide/
+https://steamcommunity.com/sharedfiles/filedetails/?id=640845497
