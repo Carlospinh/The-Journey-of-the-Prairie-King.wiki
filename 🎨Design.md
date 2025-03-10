@@ -1,6 +1,6 @@
 ### **NARRATIVE STRUCTURE**
-The square, regular-shaped base reminds us of the same shape as a ring, and (knowing that the game works in rounds) we can see that the space has a competitive connotation, so it means, the space is a battlefield. As the game progresses and the player moves through the rounds, the theme of the map changes according to the number of rounds reached. It starts in the desert, then our character travels to a forest, and finally to a snowy cementery. It is obvious that the enemies change as the atmosphere changes. 
-The story behind the game is based on a western cowboy trying to escape and advance from the various obstacles he encounters during his journey. The cowboy, ‘the prairie king’, faces three bosses throughout the game, two of them cowboys and the last one is a witch called Fecter.
+The square, **regular-shaped base reminds us of the same shape as a ring**, and (knowing that the game works in rounds) we can see that the space has a competitive connotation, so it means, the space is a battlefield. As the game progresses and the player moves through the rounds, the theme of the map changes according to the number of rounds reached. It starts in the desert, then our character travels to a forest, and finally to a snowy cementery. It is obvious that the enemies change as the atmosphere changes. 
+The story behind the game is based on a western cowboy trying to escape and advance from the various obstacles he encounters during his journey.** The cowboy, ‘the prairie king’**, faces three bosses throughout the game, two of them cowboys and the last one is a witch called Fecter.
 
 ***
 
@@ -90,7 +90,9 @@ LEVEL 10
 ### **GAMEPLAY**
 
 The king of the prairie faces three different stages during the game (in the original mini-game there are 13 levels but in the project only 10 with their particular challenges will be worked on). The map contains 4 entrances centred on each side. You are in the map, and enemies start to appear from the entrances. You try to survive from each mob, avoid their attacks and arrive to the final of the game. For that, is recomended using the diagonal shoot being in the corners for a best accuracy and efficiency on your attacks.
+
 Enemies and bosses get stronger and faster as you progress through the game. In each stage you must fight versus three bosses. Collecting is very important to beat the levels, just like the coins that appear when you kill enemies, they are used to buy power-ups that will help you escape and collect more items. There are also friendly characters that helps you to survive, like 1_Up and others items that you get on the game. Luck has no effect on the game. 
+
 When you beat the game without dying once you get the achievement ‘Fector's Challenge’. You appear in the game with three lives and gain more as you progress through the game. Your lives are removed as an enemy hits you, until you run out of lives and die with the next hit. 
 
 ***
