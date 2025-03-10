@@ -1,11 +1,15 @@
 ### **Music** 
 Each stage in the game will have its own ambient music that reflects the theme and atmosphere of the environment. The music for each stage will remain consistent throughout the levels, creating a unique experience for the player. Only in the final levels of each stage, when facing the final boss, will the music shift to a more intense and energetic theme. This helps immerse the player in the different settings and enhances the overall experience of the game.
 
-* ["The Outlaw"](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/The%20Outlaw.mp3): 
-* ["Overworld"](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Overworld.mp3):
-* ["Final Boss & Ending"](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Final%20Boss%20%26%20Ending.mp3): 
-* [Cowboy Singing](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Cowboy_Singing.mp3):
-* [Cowboy Boss](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Cowboy_Boss.mp3):   
+* ["The Outlaw"](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/The%20Outlaw.mp3): An intense and tense melody that reflects the presence of a dangerous outlaw on the horizon, capturing the peril and rebellion of the cowboy as he battles against wrongdoers.
+
+* ["Overworld"](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Overworld.mp3): A vibrant and adventurous theme that accompanies the player while exploring the vast prairies, conveying the sense of freedom and the vastness of the open world where the cowboy faces challenges.
+
+* ["Final Boss & Ending"](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Final%20Boss%20%26%20Ending.mp3): An epic and dramatic piece that plays during the final boss battle, followed by a closing melody that marks the conclusion of the story, reflecting both the climax and the resolution of the adventure.
+
+* [Cowboy Singing](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Cowboy_Singing.mp3): A melodic and nostalgic theme where the cowboy sings a ballad, evoking a sense of solitary reflection as he faces the hardships of the desert and his own thoughts.
+
+* [Cowboy Boss](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Cowboy_Boss.mp3): A strong and imposing theme that plays when the cowboy faces a powerful boss, with a marked rhythm that accentuates the tension and challenge of defeating these formidable enemies.
 
 ![](https://i.imgur.com/L9hkgZY.png)
 
