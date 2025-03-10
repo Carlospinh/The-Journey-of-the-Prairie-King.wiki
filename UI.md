@@ -57,3 +57,6 @@ When transitioning between levels, the screen flashes with a brief animation, gi
 ### **WEBGRAFIA**
 https://www.spriters-resource.com/fullview/82481/
 https://www.youtube.com/watch?v=sJ8pIpVnKns
+https://github.com/sophiesmith/prairie-king
+https://github.com/huytran0759/PrairieKing
+
