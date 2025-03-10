@@ -1,11 +1,11 @@
 ### **Music** 
 Each stage in the game will have its own ambient music that reflects the theme and atmosphere of the environment. The music for each stage will remain consistent throughout the levels, creating a unique experience for the player. Only in the final levels of each stage, when facing the final boss, will the music shift to a more intense and energetic theme. This helps immerse the player in the different settings and enhances the overall experience of the game.
 
-* "The Outlaw": 
-* "Overworld":
-* "Final Boss & Ending": 
-* Cowboy Singing:
-* Cowboy Boss:   
+* ["The Outlaw"](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/The%20Outlaw.mp3): 
+* ["Overworld"](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Overworld.mp3):
+* ["Final Boss & Ending"](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Final%20Boss%20%26%20Ending.mp3): 
+* [Cowboy Singing](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Cowboy_Singing.mp3):
+* [Cowboy Boss](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/Music/Cowboy_Boss.mp3):   
 
 ![](https://i.imgur.com/L9hkgZY.png)
 
@@ -41,21 +41,3 @@ The final battle occurs at the end of the Forest stage, and the music shifts to 
 * [Cowboy Dead Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Dead.wav):
 
 ![image](https://github.com/user-attachments/assets/ae740be0-b845-49e2-ae85-87da42821b2c)
-
-***
-
-### **Audio Links List**
-* Music:
-  * [Prairie Stage Theme - Level 1-4](https://drive.google.com/file/d/1PZQcBBHuItis4-_xs1FTm9faZPl9D_Kj/view?usp=sharing)
-  * [Forest Stage Theme - Level 6-9](https://drive.google.com/file/d/1aru10Ea9Lkn2KpS1YLbRMLwBbAhVZz0w/view?usp=sharing)
-  * [Boss Battle Theme - Level 5&10](https://drive.google.com/file/d/1O9hNILWjHmgxIbp9UwuJ9PFhUzxUbkHF/view?usp=sharing)
-* Sound Effects:
-  * [Gunshot Sound](https://drive.google.com/file/d/1AVqU-rqX7OyXDXPiqBBnZ9olLf5n8qz8/view?usp=sharing)
-  * [Enemy Hit Sound](https://drive.google.com/file/d/1_QiAsql7bbQuSBzaamSTXH0AFUQDBnmj/view?usp=sharing)
-  * [Item Pickup Sound](https://drive.google.com/file/d/1hRvl5CPgWI-4QEBhoG1EgQjrmobl8xkA/view?usp=sharing)
-  * [Boss Sound](https://drive.google.com/file/d/1SHGgVC2qhepAycrOlhMwin-MVYaQKGZB/view?usp=sharing)
-  * [Player Hit Sound](https://drive.google.com/file/d/1T5mWLCutVgp9X6gwrrmfgg5KHLXI3Mu1/view?usp=sharing)
-  * [Coin Pickup Sound](https://drive.google.com/file/d/1vSMe16R2TM3VLtEMSmfq3tkwfrZ9JkNO/view?usp=sharing)
-  * [Walking Sound](https://drive.google.com/file/d/1SmJ7xccu_mzfAm44hAspKz7moA4fijtB/view?usp=sharing)
-
-Coffee
