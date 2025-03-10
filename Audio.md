@@ -34,6 +34,18 @@ The sound when the player takes damage, like a heavy hit or impact reaction.
 A classic sound of coins being collected in arcade games to reinforce the action of collecting points.
 * Walking Sound:
 The sound of the player's footsteps when moving. A rhythmic and consistent noise, mimicking the pace of walking across the terrain.
+* Start sound:
+* Cowboy Monster Hit Sound:
+* Cowboy Gunshot:
+* Cowboy Undead Sound:
+* Cowboy Secret Sound:
+* Cowboy Powerup Sound:
+* Cowboy Gunload Sound:
+* Cowboy Gopher Sound:
+* Cowboy Footsteps Sound:
+* Cowboy Explosion Sound:
+* Cowboy Dead Sound(2):
+* Cowboy Dead Sound:
 
 ![image](https://github.com/user-attachments/assets/ae740be0-b845-49e2-ae85-87da42821b2c)
 
@@ -41,7 +53,7 @@ The sound of the player's footsteps when moving. A rhythmic and consistent noise
 
 ### **Audio Links List**
 * Music:
-  * [Prarire Stage Theme - Level 1-4](https://drive.google.com/file/d/1PZQcBBHuItis4-_xs1FTm9faZPl9D_Kj/view?usp=sharing)
+  * [Prairie Stage Theme - Level 1-4](https://drive.google.com/file/d/1PZQcBBHuItis4-_xs1FTm9faZPl9D_Kj/view?usp=sharing)
   * [Forest Stage Theme - Level 6-9](https://drive.google.com/file/d/1aru10Ea9Lkn2KpS1YLbRMLwBbAhVZz0w/view?usp=sharing)
   * [Boss Battle Theme - Level 5&10](https://drive.google.com/file/d/1O9hNILWjHmgxIbp9UwuJ9PFhUzxUbkHF/view?usp=sharing)
 * Sound Effects:
