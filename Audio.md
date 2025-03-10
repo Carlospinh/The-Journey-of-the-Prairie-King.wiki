@@ -27,17 +27,17 @@ The final battle occurs at the end of the Forest stage, and the music shifts to 
 
 ### **FX (Sound Effects)**
 
-* [Start sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Sound_Start.wav):
-* [Cowboy Monster Hit Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Monster_Hit.wav):
-* [Cowboy Gunshot](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Gunshot.wav):
-* [Cowboy Undead Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Undead.wav):
-* [Cowboy Secret Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Secret.wav):
-* [Cowboy PowerUp Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Powerup.wav):
-* [Cowboy Gunload Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Gunload.wav):
-* [Cowboy Gopher Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Gopher.wav):
-* [Cowboy Footsteps Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Footstep.wav):
-* [Cowboy Explosion Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Explosion.wav):
-* [Cowboy Dead Sound(2)](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Dead_2.wav):
-* [Cowboy Dead Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Dead.wav):
+* [Start sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Sound_Start.wav): The initial sound that marks the beginning of the game, creating a sense of anticipation and excitement as the adventure begins.
+* [Cowboy Monster Hit Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Monster_Hit.wav): A sound effect indicating when a monster is hit by the cowboy, delivering a strong and satisfying impact sound.
+* [Cowboy Gunshot](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Gunshot.wav): The signature sound of a revolver shot, with a loud echo that highlights the cowboy’s combat action.
+* [Cowboy Undead Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Undead.wav): A sinister and creepy sound representing the presence of an undead enemy, adding tension and mystery to the atmosphere.
+* [Cowboy Secret Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Secret.wav): A distinctive sound triggered when a secret or hidden area is discovered, creating a sense of achievement and surprise.
+* [Cowboy PowerUp Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Powerup.wav): An energizing sound that plays when the cowboy collects a power-up, suggesting that his power has temporarily increased.
+* [Cowboy Gunload Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Gunload.wav): The metallic and rough sound of reloading the revolver, enhancing the immersion in the cowboy's combat actions.
+* [Cowboy Gopher Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Gopher.wav): A funny and quirky sound related to gophers, possibly indicating a surprise or amusing interaction in the game.
+* [Cowboy Footsteps Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Footstep.wav): The sound of the cowboy's footsteps walking on different surfaces, providing a sense of realistic movement.
+* [Cowboy Explosion Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Explosion.wav): The loud, resonating boom of an explosion, conveying power and chaos when a detonation occurs in the game.
+* [Cowboy Dead Sound(2)](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Dead_2.wav): A sound indicating that the cowboy has fallen in battle, typically with a sad or dramatic tone marking the character’s death.
+* [Cowboy Dead Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Dead.wav): A second sound effect for the cowboy's death, possibly with a variation, emphasizing failure or loss in the game.
 
 ![image](https://github.com/user-attachments/assets/ae740be0-b845-49e2-ae85-87da42821b2c)
