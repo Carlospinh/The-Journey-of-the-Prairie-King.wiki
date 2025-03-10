@@ -26,21 +26,8 @@ The final battle occurs at the end of the Forest stage, and the music shifts to 
 ***
 
 ### **FX (Sound Effects)**
-* Gunshot Sound: 
-The sound of the player's gunshot. A clear, sharp noise with distortion to simulate the action of firing a pistol.
-* Enemy Hit Sound: 
-When an enemy is hit by a shot. A metallic or "clunky" sound that indicates impact.
-*Item Pickup Sound: 
-A cheerful and positive sound when the player collects an item or power-up.
-* Boss Sound: 
-A deeper, more profound sound when a boss appears, adding a sense of power.
-* Player Hit Sound: 
-The sound when the player takes damage, like a heavy hit or impact reaction.
-* Coin Pickup Sound: 
-A classic sound of coins being collected in arcade games to reinforce the action of collecting points.
-* Walking Sound:
-The sound of the player's footsteps when moving. A rhythmic and consistent noise, mimicking the pace of walking across the terrain.
-* Start sound:
+
+* [Start sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Sound_Start.wav):
 * Cowboy Monster Hit Sound:
 * Cowboy Gunshot:
 * Cowboy Undead Sound:
