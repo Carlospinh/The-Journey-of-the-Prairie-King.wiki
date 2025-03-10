@@ -28,17 +28,17 @@ The final battle occurs at the end of the Forest stage, and the music shifts to 
 ### **FX (Sound Effects)**
 
 * [Start sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Sound_Start.wav):
-* Cowboy Monster Hit Sound:
-* Cowboy Gunshot:
-* Cowboy Undead Sound:
-* Cowboy Secret Sound:
-* Cowboy Powerup Sound:
-* Cowboy Gunload Sound:
-* Cowboy Gopher Sound:
-* Cowboy Footsteps Sound:
-* Cowboy Explosion Sound:
-* Cowboy Dead Sound(2):
-* Cowboy Dead Sound:
+* [Cowboy Monster Hit Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Monster_Hit.wav):
+* [Cowboy Gunshot](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Gunshot.wav):
+* [Cowboy Undead Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Undead.wav):
+* [Cowboy Secret Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Secret.wav):
+* [Cowboy PowerUp Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Powerup.wav):
+* [Cowboy Gunload Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Gunload.wav):
+* [Cowboy Gopher Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Gopher.wav):
+* [Cowboy Footsteps Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Footstep.wav):
+* [Cowboy Explosion Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Explosion.wav):
+* [Cowboy Dead Sound(2)](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Dead_2.wav):
+* [Cowboy Dead Sound](https://github.com/Carlospinh/The-Journey-of-the-Prairie-King/blob/main/resources/Audio/FX/Cowboy_Dead.wav):
 
 ![image](https://github.com/user-attachments/assets/ae740be0-b845-49e2-ae85-87da42821b2c)
 
