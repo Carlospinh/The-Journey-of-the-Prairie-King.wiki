@@ -6,7 +6,7 @@ Journey of the Prairie King is a minigame featured in Stardew Valley. Players ta
 
 ## Students Involved / Github Accounts:
 
-* Carlos Pinheiro Carrió ([Carlospinh](https://github.com/Carlospinh))
+* Carlos Pinheiro Carrión ([Carlospinh](https://github.com/Carlospinh))
 * Marc Pladellorens Pérez ([MarcPladellorensPerez](https://github.com/MarcPladellorensPerez))
 * Ismael el Khassal Garnan ([ismaelkhassal](https://github.com/ismaelkhassal))
 
